@@ -1,0 +1,37 @@
+- op: add
+  path: /spec/template/spec
+  value:
+    subdomain: mendset-peers
+    automountServiceAccountToken: false
+    nodeSelector:
+      kubernetes.io/arch: amd64
+      mendset-b200: "true"
+    affinity:
+      podAntiAffinity:
+        requiredDuringSchedulingIgnoredDuringExecution:
+          - labelSelector:
+              matchLabels: {app: mendset}
+            topologyKey: kubernetes.io/hostname
+    containers:
+      - name: engine
+        image: mendset-vllm:0.1.0
+        imagePullPolicy: IfNotPresent
+        env:
+          - {name: MENDSET_HOST, value: mendset-0.mendset-peers}
+          - name: MENDSET_RUN_ID
+            valueFrom:
+              configMapKeyRef: {name: mendset-run, key: id}
+        resources:
+          requests: {cpu: "20", memory: 220Gi}
+          limits: {nvidia.com/gpu: 4}
+        volumeMounts:
+          - {name: model, mountPath: /model, readOnly: true}
+          - {name: results, mountPath: /results}
+          - {name: shm, mountPath: /dev/shm}
+    volumes:
+      - name: model
+        persistentVolumeClaim: {claimName: mendset-model, readOnly: true}
+      - name: results
+        persistentVolumeClaim: {claimName: mendset-results}
+      - name: shm
+        emptyDir: {medium: Memory, sizeLimit: 16Gi}

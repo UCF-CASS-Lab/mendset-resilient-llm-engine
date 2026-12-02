@@ -1,0 +1,81 @@
+[
+    {
+        "mode":  "reload",
+
+        "core_pid":  3008983,
+        "worker_pids":  [
+                            3009204,
+                            3009205,
+                            3009206,
+                            3009207
+                        ],
+        "surviving_workers":  [
+
+                              ],
+        "exit_observation_s":  2.4599703596904874,
+        "recomputed_prefix_tokens":  9,
+        "cached_prefix_tokens":  0,
+        "replacement_core_pid":  3010192,
+        "replacement_worker_pids":  [
+                                        3010414,
+                                        3010415,
+                                        3010416,
+                                        3010417
+                                    ],
+        "checkpoint_to_signal_s":  0.00025511253625154495,
+        "replacement_launch_s":  50.68587600346655,
+        "request_setup_s":  0.051112561486661434,
+        "first_step_s":  0.03325138706713915,
+        "total_tokens":  128,
+        "matching_tokens":  117,
+        "matching_prefix_tokens":  117,
+        "first_difference":  {
+                                 "token_number":  118,
+                                 "expected":  279,
+                                 "received":  4843
+                             },
+        "reference_sha256":  "3b9d0ae018dcccb9a2d7ec263f83a5864fe075d24e5ff3b3684928ddeeafc6af",
+        "delivery_gap_s":  53.312647730112076,
+        "output_sha256":  "8beac02462ed8243f65b761e6a533d2f0320147e9105470c4475729f46e0cb1b"
+    },
+    {
+        "mode":  "reuse",
+
+        "core_pid":  3011583,
+        "worker_pids":  [
+                            3011886,
+                            3011887,
+                            3011888,
+                            3011889
+                        ],
+        "surviving_workers":  [
+
+                              ],
+        "exit_observation_s":  2.50999204069376,
+        "kv_sha256":  [
+                          "73bae956ad0e808079ef92b33ec9383ddccf984a4c69e062fef895ab435a9e7b",
+                          "b40a0c887581db5cc4270d544dc01e3dfa5df85dbe195f0bf3f2d7961aefba19",
+                          "07283f3deb1c532a03ac814348bcce04de0e7a51216c6948f539a23479112a9d",
+                          "c4102261cde536ae9c0b5550dcddd5a84d5eb7f121df4dee7ec99093f936eaab"
+                      ],
+        "replacement_core_pid":  3013074,
+        "replacement_worker_pids":  [
+                                        3013100,
+                                        3013101,
+                                        3013102,
+                                        3013103
+                                    ],
+        "checkpoint_to_signal_s":  0.00932422373443842,
+        "replacement_launch_s":  48.91342168580741,
+        "request_setup_s":  0.053919438272714615,
+        "first_step_s":  0.24010332487523556,
+        "total_tokens":  128,
+        "matching_tokens":  128,
+        "matching_prefix_tokens":  128,
+        "first_difference":  null,
+        "reference_sha256":  "3b9d0ae018dcccb9a2d7ec263f83a5864fe075d24e5ff3b3684928ddeeafc6af",
+        "delivery_gap_s":  51.82523432932794,
+        "output_sha256":  "3b9d0ae018dcccb9a2d7ec263f83a5864fe075d24e5ff3b3684928ddeeafc6af",
+        "cursor_and_hash_verification_s":  0.053919438272714615
+    }
+]

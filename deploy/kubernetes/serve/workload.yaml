@@ -1,0 +1,15 @@
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: mendset
+  labels: {app: mendset}
+spec:
+  serviceName: mendset-peers
+  podManagementPolicy: Parallel
+  replicas: 2
+  selector:
+    matchLabels: {app: mendset}
+  template:
+    metadata:
+      labels: {app: mendset}
+    spec: {}

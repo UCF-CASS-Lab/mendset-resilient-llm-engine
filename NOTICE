@@ -1,0 +1,10 @@
+Mendset resilient LLM engine
+
+Portions derived from Mendset LLM Resilience Engine, Copyright (c) 2026 UCF CASS Lab.
+Source revision aa6178a494a70dbfadfe74162c253d7a47e3df13 from
+https://github.com/UCF-CASS-Lab/mendset-llm-resilience-engine
+See LICENSE for the Business Source License 1.1 terms and change date.
+
+vLLM is a separately installed dependency distributed under Apache License 2.0.
+The model weights have their respective upstream licenses.
+

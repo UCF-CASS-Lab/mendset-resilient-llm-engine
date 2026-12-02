@@ -1,0 +1,101 @@
+[
+  {
+
+    "model": "GPT-OSS-120B",
+    "tp": 4,
+    "ep": 4,
+    "trials": {
+      "engine": {
+        "tokens": 128,
+        "output_ids_sha256": "891bd7168cb53207919e25f1e8f175fbb979b5ac4b41fc3001faa921359d5be3",
+        "pause_after_token_4_s": 39.8283,
+        "free_blocks_per_rank": [
+          512,
+          512,
+          512,
+          512
+        ]
+      },
+      "standby": {
+        "tokens": 128,
+        "output_ids_sha256": "891bd7168cb53207919e25f1e8f175fbb979b5ac4b41fc3001faa921359d5be3",
+        "pause_after_token_4_s": 6.5763,
+        "free_blocks_per_rank": [
+          512,
+          512,
+          512,
+          512
+        ]
+      },
+      "rank": {
+        "tokens": 128,
+        "output_ids_sha256": "891bd7168cb53207919e25f1e8f175fbb979b5ac4b41fc3001faa921359d5be3",
+        "pause_after_token_4_s": 6.9416,
+        "free_blocks_per_rank": [
+          512,
+          512,
+          512,
+          512
+        ]
+      }
+    },
+    "reused_kv_on_restart": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "replacement": {
+      "rank": 2,
+      "cross_host": true,
+      "survivors": 3,
+      "layer_records": 36
+    },
+    "benchmark": {
+      "ordinary": {
+        "output_tokens_per_s": 27.05704645790374,
+        "median_ttft_ms": 147.0203660428524
+      },
+      "protected": {
+        "output_tokens_per_s": 16.393262544408348,
+        "median_ttft_ms": 190.94038708135486
+      }
+    }
+  },
+  {
+
+    "model": "GPT-OSS-120B",
+    "tp": 2,
+    "ep": 2,
+    "trials": {
+      "engine": {
+        "tokens": 128,
+        "output_ids_sha256": "96e465d5fbc927cba3b8b21629485735d71fb95c18bb08f18d102ff32b17c1c6",
+        "pause_after_token_4_s": 41.0545,
+        "free_blocks_per_rank": [
+          512,
+          512
+        ]
+      },
+      "rank": {
+        "tokens": 128,
+        "output_ids_sha256": "96e465d5fbc927cba3b8b21629485735d71fb95c18bb08f18d102ff32b17c1c6",
+        "pause_after_token_4_s": 5.544,
+        "free_blocks_per_rank": [
+          512,
+          512
+        ]
+      }
+    },
+    "reused_kv_on_restart": [
+      true,
+      true
+    ],
+    "replacement": {
+      "rank": 1,
+      "cross_host": true,
+      "survivors": 1,
+      "layer_records": 36
+    }
+  }
+]

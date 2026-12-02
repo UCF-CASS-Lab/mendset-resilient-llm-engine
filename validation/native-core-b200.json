@@ -1,0 +1,30 @@
+{
+
+  "core_pid": 1622020,
+  "worker_pids": [
+    1623605,
+    1623606,
+    1623607,
+    1623608
+  ],
+  "surviving_workers": [],
+  "exit_observation_s": 2.759772978723049,
+  "replacement_core_pid": 1628749,
+  "replacement_worker_pids": [
+    1629640,
+    1629641,
+    1629642,
+    1629643
+  ],
+  "checkpoint_to_signal_s": 0.010852532461285591,
+  "replacement_launch_s": 52.36907555162907,
+  "cursor_and_hash_verification_s": 0.056542024947702885,
+  "matching_tokens": 128,
+  "delivery_gap_s": 55.56755656842142,
+  "kv_sha256": [
+    "73bae956ad0e808079ef92b33ec9383ddccf984a4c69e062fef895ab435a9e7b",
+    "b40a0c887581db5cc4270d544dc01e3dfa5df85dbe195f0bf3f2d7961aefba19",
+    "07283f3deb1c532a03ac814348bcce04de0e7a51216c6948f539a23479112a9d",
+    "c4102261cde536ae9c0b5550dcddd5a84d5eb7f121df4dee7ec99093f936eaab"
+  ]
+}

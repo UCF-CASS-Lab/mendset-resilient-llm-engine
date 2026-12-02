@@ -1,0 +1,140 @@
+[
+  {
+    "model": "GPT-OSS-120B",
+    "configuration": "TP2/EP2, decode CUDA graphs, 192-token prompt and prefill interruption",
+
+    "trials": {
+      "engine": {
+        "tokens": 128,
+        "output_ids_sha256": "8901fb0f2390a23e07aa25b6e27a3866c262691acd2a5ddcb14179ce57989c83",
+        "ttft_s": 45.6009,
+        "free_blocks_per_rank": [
+          512,
+          512
+        ]
+      },
+      "standby": {
+        "tokens": 128,
+        "output_ids_sha256": "8901fb0f2390a23e07aa25b6e27a3866c262691acd2a5ddcb14179ce57989c83",
+        "ttft_s": 4.2921,
+        "free_blocks_per_rank": [
+          512,
+          512
+        ]
+      },
+      "rank": {
+        "tokens": 128,
+        "output_ids_sha256": "8901fb0f2390a23e07aa25b6e27a3866c262691acd2a5ddcb14179ce57989c83",
+        "ttft_s": 8.3088,
+        "free_blocks_per_rank": [
+          512,
+          512
+        ]
+      }
+    },
+    "reused_kv_on_restart": [
+      true,
+      true
+    ],
+    "replacement": {
+      "rank": 1,
+      "cross_host": true,
+      "survivors": 1,
+      "layer_records": 36
+    }
+  },
+  {
+    "model": "GPT-OSS-120B",
+    "configuration": "TP2/EP2, cold standby, prefix retention",
+
+    "trials": {
+      "engine": {
+        "tokens": 128,
+        "output_ids_sha256": "4bd4371fc27bfbdf2556eac016664b83b4f41f15f470df902d993be2e464d9dd",
+        "ttft_s": 2.7655,
+        "free_blocks_per_rank": [
+          512,
+          512
+        ]
+      },
+      "standby": {
+        "tokens": 128,
+        "output_ids_sha256": "4bd4371fc27bfbdf2556eac016664b83b4f41f15f470df902d993be2e464d9dd",
+        "ttft_s": 0.1956,
+        "free_blocks_per_rank": [
+          512,
+          512
+        ]
+      },
+      "rank": {
+        "tokens": 128,
+        "output_ids_sha256": "4bd4371fc27bfbdf2556eac016664b83b4f41f15f470df902d993be2e464d9dd",
+        "ttft_s": 0.2214,
+        "free_blocks_per_rank": [
+          512,
+          512
+        ]
+      }
+    },
+    "reused_kv_on_restart": [
+      true,
+      true
+    ],
+    "replacement": {
+      "rank": 1,
+      "cross_host": true,
+      "survivors": 1,
+      "layer_records": 36
+    },
+    "prefix-result": {
+      "cached_tokens": [
+        48,
+        48
+      ]
+    }
+  },
+  {
+    "model": "GPT-OSS-120B",
+    "configuration": "TP2/EP2, Apptainer image",
+
+    "trials": {
+      "engine": {
+        "tokens": 128,
+        "output_ids_sha256": "96e465d5fbc927cba3b8b21629485735d71fb95c18bb08f18d102ff32b17c1c6",
+        "ttft_s": 3.5941,
+        "free_blocks_per_rank": [
+          512,
+          512
+        ]
+      },
+      "standby": {
+        "tokens": 128,
+        "output_ids_sha256": "96e465d5fbc927cba3b8b21629485735d71fb95c18bb08f18d102ff32b17c1c6",
+        "ttft_s": 0.2215,
+        "free_blocks_per_rank": [
+          512,
+          512
+        ]
+      },
+      "rank": {
+        "tokens": 128,
+        "output_ids_sha256": "96e465d5fbc927cba3b8b21629485735d71fb95c18bb08f18d102ff32b17c1c6",
+        "ttft_s": 0.2367,
+        "free_blocks_per_rank": [
+          512,
+          512
+        ]
+      }
+    },
+    "reused_kv_on_restart": [
+      true,
+      true
+    ],
+    "replacement": {
+      "rank": 1,
+      "cross_host": true,
+      "survivors": 1,
+      "layer_records": 36
+    }
+  }
+]

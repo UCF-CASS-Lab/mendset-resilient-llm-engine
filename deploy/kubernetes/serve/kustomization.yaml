@@ -1,0 +1,12 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources: [workload.yaml, api.yaml]
+components: [../common]
+patches:
+  - target: {kind: StatefulSet, name: mendset}
+    patch: |-
+      - op: add
+        path: /spec/template/spec/containers/0/readinessProbe
+        value:
+          exec: {command: [sh, -c, 'case "$HOSTNAME" in *-0) curl -fsS http://127.0.0.1:30000/health;; *) test -e /results/"$MENDSET_RUN_ID"/listener.json;; esac']}
+          periodSeconds: 5

@@ -1,0 +1,25 @@
+{
+
+  "slurm_state": "COMPLETED",
+  "model": "GPT-OSS-120B",
+  "gpus": "4 x B200",
+  "tp": 4,
+  "ep": 4,
+  "failure": "All four active workers killed after output token 4",
+  "matching_output_tokens": 128,
+  "client_delivery_gap_s": 45.05291412118822,
+  "kill_and_initialize_s": 43.601975589990616,
+  "restore_cursor_s": 0.09986789617687464,
+  "per_rank_reused": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "idle_blocks_after_request": [
+    512,
+    512,
+    512,
+    512
+  ]
+}
